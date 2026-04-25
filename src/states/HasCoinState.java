@@ -14,7 +14,7 @@ public class HasCoinState implements VendingMachineInt{
 
     @Override
     public void selectItem() {
-        System.out.println("item selected...");
+        System.out.println("item selecting...");
         vendingMachine.setState(vendingMachine.dispenseState);
     }
 

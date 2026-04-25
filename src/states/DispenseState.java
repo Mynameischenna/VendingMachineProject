@@ -19,7 +19,7 @@ public class DispenseState implements VendingMachineInt{
 
     @Override
     public void dispense() {
-        System.out.println("dispensed ..");
+        System.out.println("dispensing ..");
         vendingMachine.count --;
 
         if (vendingMachine.count == 0){
